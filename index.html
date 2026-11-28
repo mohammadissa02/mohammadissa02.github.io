@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohammad Issa — Cybersecurity, networking, and defensive security portfolio.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Mohammad Issa | Network Security</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Source+Code+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Terminal boot screen -->
+  <div id="boot-screen" class="boot-screen" aria-live="polite" aria-label="Loading portfolio">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-controls" aria-hidden="true">
+          <span class="control close"></span>
+          <span class="control minimize"></span>
+          <span class="control maximize"></span>
+        </div>
+        <div class="terminal-title">mohammad@portfolio:~$</div>
+      </div>
+      <div class="terminal-body">
+        <pre id="boot-text" class="boot-text"></pre>
+        <span class="cursor" aria-hidden="true">█</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="nav-logo" href="#home" aria-label="Mohammad Issa home">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">Mohammad_Issa</span>
+        <span class="logo-bracket">]</span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link" data-text="./home">::home</a>
+        <a href="#about" class="nav-link" data-text="./whoami">::whoami</a>
+        <a href="#skills" class="nav-link" data-text="./skills">::skills</a>
+        <a href="#projects" class="nav-link" data-text="./projects">::projects</a>
+        <a href="#interests" class="nav-link" data-text="./interests">::interests</a>
+        <a href="#contact" class="nav-link" data-text="./contact">::contact</a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <canvas id="matrix-canvas" class="matrix-bg" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero" aria-label="Home">
+      <div class="hero-content">
+        <div class="ascii-art" aria-hidden="true">
+          <pre id="ascii-text" class="ascii-animation"></pre>
+        </div>
+
+        <h1 class="glitch-target">MOHAMMAD <span class="highlight">ISSA</span></h1>
+        <p class="hero-subtitle">Cybersecurity | CCNA Certified</p>
+        <p class="hero-description">
+          Cybersecurity degree holder and CCNA-certified. Focused on network security and defensive cybersecurity, building practical technical skills through hands-on labs and projects.
+        </p>
+
+        <div class="terminal-prompt" aria-label="Terminal command animation">
+          <span class="prompt-user">mohammad@cyber</span>
+          <span class="prompt-separator">:</span>
+          <span class="prompt-path">~</span>
+          <span class="prompt-symbol">$</span>
+          <span id="typed-text" class="typed-text"></span>
+          <span class="terminal-cursor" aria-hidden="true">█</span>
+        </div>
+
+  <div class="hero-stats" aria-label="Professional highlights">
+  <div class="stat-item">
+    <span class="stat-value">CCNA</span>
+    <span class="stat-label">CERTIFIED</span>
+  </div>
+  <div class="stat-item">
+   <span class="stat-value">CYBER</span>
+<span class="stat-label">DEFENSIVE SECURITY</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-value">OPEN</span>
+    <span class="stat-label">TO OPPORTUNITIES</span>
+  </div>
+</div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary"><span class="btn-text">[ VIEW PROJECTS ]</span></a>
+          <a href="#contact" class="btn btn-secondary"><span class="btn-text">[ CONTACT ME ]</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="terminal-prompt">mohammad@about:~$ </span>
+            <span class="command">cat ./profile.json</span>
+          </h2>
+        </div>
+
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-controls" aria-hidden="true">
+              <span class="control close"></span>
+              <span class="control minimize"></span>
+              <span class="control maximize"></span>
+            </div>
+            <div class="terminal-title">profile.json</div>
+          </div>
+          <div class="terminal-content">
+            <div class="code-block">
+              <pre><code class="language-json">{
+  {
+  "name": "Mohammad Issa",
+  "location": "Jordan",
+  "education": {
+    "degree": "BSc in Cybersecurity",
+    "university": "Al al-Bayt University",
+    "period": "2021 - 2025"
+  },
+  "certification": "Cisco Certified Network Associate (CCNA)",
+  "areas_of_interest": [
+    "Networking and Network Security",
+    "Defensive Cybersecurity",
+    "SOC Operations and Log Analysis",
+    "Digital Forensics and Incident Response (DFIR)"
+  ],
+  "career_focus": "Entry-level cybersecurity or network engineering"
+}
+</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="terminal-prompt">mohammad@skills:~$ </span>
+            <span class="command">ls -la ./skills</span>
+          </h2>
+        </div>
+
+        <div class="skills-terminal">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-controls" aria-hidden="true">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+              </div>
+              <div class="terminal-title">skills.exe</div>
+            </div>
+            <div class="terminal-content">
+              <div class="skill-categories">
+                <article class="skill-category skill-category-network">
+                  <div class="skill-category-top"><span class="skill-index">DOMAIN // 01</span><span class="skill-category-mark" aria-hidden="true">NET</span></div>
+                  <h3 class="category-title">Networking &amp; Infrastructure</h3>
+<p class="skill-category-description">
+ Understanding how modern networks are structured, how devices communicate, and how network infrastructure is configured and maintained to ensure reliable connectivity.
+</p>
+<div class="skill-items skill-tags">
+  <span class="skill-chip">TCP/IP</span>
+  <span class="skill-chip">Routing &amp; Switching</span>
+  <span class="skill-chip">VLANs</span>
+  <span class="skill-chip">Subnetting</span>
+  <span class="skill-chip">ACLs</span>
+  <span class="skill-chip">DHCP &amp; DNS</span>
+  <span class="skill-chip">NAT</span>
+  <span class="skill-chip">STP</span>
+  <span class="skill-chip">EtherChannel</span>
+  <span class="skill-chip">Network Configuration &amp; Troubleshooting</span>
+</div>
+                </article>
+
+                <article class="skill-category skill-category-security">
+                  <div class="skill-category-top"><span class="skill-index">DOMAIN // 02</span><span class="skill-category-mark" aria-hidden="true">SEC</span></div>
+                  <h3 class="category-title">Cybersecurity</h3>
+                  <p class="skill-category-description">Understanding how systems and networks face security risks, and how defensive practices help identify threats and protect digital environments.</p>
+                  <div class="skill-items skill-tags">
+                    <span class="skill-chip">SOC Operations</span>
+                    <span class="skill-chip">SIEM</span>
+                    <span class="skill-chip">Log Analysis</span>
+                    <span class="skill-chip">Network Traffic &amp; Packet Analysis</span>
+                    <span class="skill-chip">IDS/IPS Fundamentals</span>
+                    <span class="skill-chip">Web Application Security</span>
+                    <span class="skill-chip">Vulnerability Identification &amp; Remediation</span>
+                    <span class="skill-chip">Linux Security Basics</span>
+                  </div>
+                </article>
+
+                <article class="skill-category skill-category-tools">
+                  <div class="skill-category-top"><span class="skill-index">DOMAIN // 03</span><span class="skill-category-mark" aria-hidden="true">OPS</span></div>
+                  <h3 class="category-title">Tools &amp; Systems</h3>
+                  <p class="skill-category-description">A range of tools and systems supporting practical work in networking, cybersecurity, and development.</p>
+                  <div class="skill-items skill-tags">
+                    <span class="skill-chip">Wireshark</span>
+                    <span class="skill-chip">Splunk</span>
+                    <span class="skill-chip">Snort</span>
+                    <span class="skill-chip">Flask</span>
+                    <span class="skill-chip">Git</span>
+                    <span class="skill-chip">Windows</span>
+                    <span class="skill-chip">Linux (Debian)</span>
+                  </div>
+                </article>
+
+                <article class="skill-category skill-category-code">
+                  <div class="skill-category-top"><span class="skill-index">DOMAIN // 04</span><span class="skill-category-mark" aria-hidden="true">DEV</span></div>
+                  <h3 class="category-title">Programming &amp; Scripting</h3>
+                  <p class="skill-category-description">Programming and scripting languages used to build applications, automate tasks, and work with command-line environments.</p>
+                  <div class="skill-items skill-tags">
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">Bash</span>
+                  </div>
+                </article>
+              </div>
+              <p class="skills-note"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="terminal-prompt">mohammad@projects:~$ </span>
+            <span class="command">find ./projects -maxdepth 1 -type d</span>
+          </h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01: PhishGuard -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-controls" aria-hidden="true">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+              </div>
+              <div class="project-title">phishguard // phishing_detection</div>
+            </div>
+            <div class="project-content">
+              <div class="code-preview" aria-label="PhishGuard project overview">
+                <pre><code>// PhishGuard
+const analysis = {
+  targets: ["Suspicious URLs", "Email content", "(PE) files"],
+  backend: "Python / Flask",
+  engine: "Machine Learning",
+  output: "Analysis reports"
+};</code></pre>
+              </div>
+              <div class="project-info">
+                <div class="project-number">PROJECT // 01</div>
+                <h3>PhishGuard</h3>
+                <p>A two-person university project: a Flask-based application that uses machine learning to detect phishing URLs, including homograph-based URLs, analyze suspicious email content, and examine Portable Executable (PE) files for potential malware. It also features user authentication and report-summary functionality.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">PHISHING DETECTION</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Flask</span>
+                  <span class="tech-tag">Machine Learning</span>
+                  <span class="tech-tag">HTML / JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <span class="project-status">[ UNIVERSITY PROJECT ]</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Born2BeRoot -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-controls" aria-hidden="true">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+              </div>
+              <div class="project-title">born2beroot // system_administration</div>
+            </div>
+            <div class="project-content">
+              <div class="code-preview" aria-label="Born2BeRoot project overview">
+                <pre><code># Born2BeRoot
+OS: Debian GNU/Linux
+Environment: Virtual Machine
+Security setup:
+  - SSH and UFW
+  - Users, groups, and sudo
+  - AppArmor and PAM policies
+  - LVM and disk partitions</code></pre>
+              </div>
+              <div class="project-info">
+                <div class="project-number">PROJECT // 02</div>
+                <h3>Born2BeRoot</h3>
+<p>A 42 system-administration project focused on configuring and hardening a Debian server in a virtual machine. It covers user and privilege management, secure SSH access, firewall configuration, AppArmor, password policies, and encrypted LVM storage.</p>
+<div class="tech-stack">
+  <span class="tech-tag">Linux (Debian)</span>
+  <span class="tech-tag">SSH</span>
+  <span class="tech-tag">UFW</span>
+  <span class="tech-tag">AppArmor</span>
+  <span class="tech-tag">PAM</span>
+  <span class="tech-tag">LVM</span>
+  <span class="tech-tag">VirtualBox</span>
+</div>
+                
+                <div class="project-links">
+                  <a href="https://github.com/mohammadissa02/Born2BeRoot" class="btn btn-small btn-source" target="_blank" rel="noopener noreferrer">[ SOURCE CODE ]</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: Interactive Web Security Sandbox -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-controls" aria-hidden="true">
+                <span class="control close"></span>
+                <span class="control minimize"></span>
+                <span class="control maximize"></span>
+              </div>
+              <div class="project-title">web_security_sandbox // team_project</div>
+            </div>
+            <div class="project-content">
+              <div class="code-preview" aria-label="Interactive Web Security Sandbox project overview">
+                <pre><code>// Interactive Web Security Sandbox
+const lab = {
+  format: "Interactive web labs",
+  workflow: [
+    "Run a payload",
+    "Observe the behavior",
+    "Switch to the fixed version",
+    "Test the same payload again"
+  ]
+};</code></pre>
+              </div>
+              <div class="project-info">
+                <div class="project-number">PROJECT // 03</div>
+                <h3>Interactive Web Security Sandbox</h3>
+                <p>A five-member team project developed at 42 Amman, featuring a frontend-only interactive web security sandbox that demonstrates three web security vulnerabilities: DOM Clobbering, ReDoS, and Client-Side Paywall Bypass. Built entirely in the browser without a backend, the platform allows visitors to execute example payloads, observe their effects on vulnerable implementations, and compare the results with secured versions designed to prevent the same attacks.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">DOM Clobbering</span>
+  <span class="tech-tag">ReDoS</span>
+  <span class="tech-tag">Client-Side Paywall Bypass</span>
+                  <span class="tech-tag">React</span>
+  <span class="tech-tag">Vite</span>
+  <span class="tech-tag">Web Application Security</span>
+
+                </div>
+                <div class="project-links">
+                  <a href="https://mohammadissa02.github.io/Interactive-Web-Security-Sandbox/" class="btn btn-small btn-live-demo" target="_blank" rel="noopener noreferrer">[ LIVE DEMO ]</a>
+                  <a href="https://github.com/mohammadissa02/Interactive-Web-Security-Sandbox" class="btn btn-small btn-source" target="_blank" rel="noopener noreferrer">[ SOURCE CODE ]</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal interests -->
+    <section id="interests" class="about interests">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="terminal-prompt">mohammad@interests:~$ </span>
+            <span class="command">cat ./interests.txt</span>
+          </h2>
+        </div>
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-controls" aria-hidden="true">
+              <span class="control close"></span>
+              <span class="control minimize"></span>
+              <span class="control maximize"></span>
+            </div>
+            <div class="terminal-title">interests.txt</div>
+          </div>
+          <div class="terminal-content">
+            <div class="code-block interests-list"><pre><code>[01] FOOTBALL
+     Enjoying the game, the competition, and the excitement of football.
+
+[02] READING
+     Reading to deepen knowledge and understanding of important subjects.
+
+[03] HORSEMANSHIP
+     A personal goal is to become a skilled horse rider someday.</code></pre></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="terminal-prompt">mohammad@contact:~$ </span>
+            <span class="command">./establish_connection.sh</span>
+          </h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <h3>Let's connect.</h3>
+            <p>Interested in entry-level opportunities, networking, or defensive cybersecurity. You can reach me through email or the profiles below.</p>
+            <a class="contact-link" href="mailto:mohammadhakeem917@gmail.com">[ EMAIL ] <span>↗</span></a>
+            <a class="contact-link" href="https://github.com/mohammadissa02" target="_blank" rel="noopener noreferrer">[ GITHUB ] <span>↗</span></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/mohammad-issa-m17" target="_blank" rel="noopener noreferrer">[ LINKEDIN ] <span>↗</span></a>
+          </div>
+
+          <div class="contact-terminal">
+            <div class="terminal-window">
+              <div class="terminal-header">
+                <div class="terminal-controls" aria-hidden="true">
+                  <span class="control close"></span>
+                  <span class="control minimize"></span>
+                  <span class="control maximize"></span>
+                </div>
+                <div class="terminal-title">establish_connection.sh</div>
+              </div>
+              <div class="terminal-content">
+                <form class="contact-form" id="contact-form">
+                  <div class="form-group">
+                    <label class="form-label" for="contact-name">~/sender_name:</label>
+                    <input id="contact-name" type="text" name="name" class="form-input" placeholder="Enter your name" autocomplete="name" required minlength="2">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="contact-email">~/email_address:</label>
+                    <input id="contact-email" type="email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="contact-message">~/message:</label>
+                    <textarea id="contact-message" name="message" class="form-input form-textarea" placeholder="Write your message..." required minlength="10"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-submit">
+                    <span class="btn-text">[ SEND VIA EMAIL ]</span>
+                  </button>
+                  <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                  <p class="form-note"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text"><span class="terminal-prompt">mohammad@portfolio:~$ </span><span class="footer-command">echo "© <span id="current-year">2026</span> Mohammad Issa // Personal Portfolio"</span></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
