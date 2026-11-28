@@ -1,32 +1,32 @@
-/* Import Fonts */
+
 
 @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Source+Code+Pro:wght@300;400;600&display=swap");
 
 
 
-/* Hacker Theme Variables */
+
 
 :root {
 
-  --primary-color: #00ff41; /* Matrix green */
+  --primary-color: #00ff41;
 
-  --secondary-color: #008f11; /* Darker green */
+  --secondary-color: #008f11;
 
-  --accent-color: #ff0040; /* Neon red */
+  --accent-color: #ff0040;
 
-  --text-primary: #00ff41; /* Bright green */
+  --text-primary: #00ff41;
 
-  --text-secondary: #00cc33; /* Medium green */
+  --text-secondary: #00cc33;
 
-  --text-muted: #007722; /* Dark green */
+  --text-muted: #007722;
 
-  --bg-primary: #0a0a0a; /* Near black */
+  --bg-primary: #0a0a0a;
 
-  --bg-secondary: #111111; /* Dark gray */
+  --bg-secondary: #111111;
 
-  --bg-tertiary: #1a1a1a; /* Lighter dark */
+  --bg-tertiary: #1a1a1a;
 
-  --border-color: #333333; /* Dark border */
+  --border-color: #333333;
 
   --shadow-green: 0 0 20px rgba(0, 255, 65, 0.3);
 
@@ -46,7 +46,6 @@
 
 
 
-/* Reset and Base */
 
 * {
 
@@ -90,7 +89,6 @@ body {
 
 
 
-/* Matrix Rain Background */
 
 .matrix-bg {
 
@@ -112,7 +110,6 @@ body {
 
 
 
-/* Boot Screen */
 
 .boot-screen {
 
@@ -152,7 +149,6 @@ body {
 
 
 
-/* Terminal Window */
 
 .terminal-window {
 
@@ -262,7 +258,6 @@ body {
 
 
 
-/* Navigation */
 
 .navbar {
 
@@ -406,7 +401,6 @@ body {
 
 
 
-/* Mobile Menu Toggle */
 
 .nav-toggle {
 
@@ -436,7 +430,6 @@ body {
 
 
 
-/* Hero Section */
 
 .hero {
 
@@ -744,7 +737,6 @@ body {
 
 
 
-/* Buttons */
 
 .btn {
 
@@ -862,7 +854,6 @@ body {
 
 
 
-/* Sections */
 
 section {
 
@@ -913,8 +904,6 @@ section {
 }
 
 
-
-/* About Section */
 
 .about {
 
@@ -994,7 +983,6 @@ section {
 
 
 
-/* Skills Section */
 
 .skills {
 
@@ -1150,7 +1138,6 @@ section {
 
 
 
-/* Projects Section */
 
 .projects {
 
@@ -1352,7 +1339,6 @@ section {
 
 
 
-/* Contact Section */
 
 .contact {
 
@@ -1460,7 +1446,6 @@ section {
 
 
 
-/* Footer */
 
 .footer {
 
@@ -1546,7 +1531,6 @@ section {
 
 
 
-/* Animations */
 
 @keyframes fadeInUp {
 
@@ -1594,7 +1578,6 @@ section {
 
 
 
-/* Utility Classes */
 
 .fade-in {
 
@@ -1618,7 +1601,6 @@ section {
 
 
 
-/* Scrollbar Styling */
 
 ::-webkit-scrollbar {
 
@@ -1654,7 +1636,6 @@ section {
 
 
 
-/* Selection Styling */
 
 ::selection {
 
@@ -1666,7 +1647,6 @@ section {
 
 
 
-/* Responsive Design */
 
 @media (max-width: 768px) {
 
@@ -1724,7 +1704,6 @@ section {
 
 
 
-  /* Hamburger Animation */
 
   .nav-toggle.active .bar:nth-child(2) {
 
@@ -1854,7 +1833,6 @@ section {
 
 
 
-/* Small Mobile */
 
 @media (max-width: 480px) {
 
@@ -1918,7 +1896,6 @@ section {
 
 
 
-/* Large Screens */
 
 @media (min-width: 1400px) {
 
@@ -1940,17 +1917,15 @@ section {
 
 
 
-/* Dark Mode Support (already implemented) */
 
 @media (prefers-color-scheme: dark) {
 
-  /* Already optimized for dark theme */
+
 
 }
 
 
 
-/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1980,7 +1955,6 @@ section {
 
 
 
-/* High Contrast Mode */
 
 @media (prefers-contrast: high) {
 
@@ -2014,7 +1988,6 @@ section {
 
 
 
-/* Personal portfolio integration */
 
 .skip-link {
 
@@ -2358,7 +2331,6 @@ section {
 
 
 
-/* Navigation, continuous Matrix background, and updated skill layout */
 
 html {
 
@@ -2482,7 +2454,6 @@ section {
 
 
 
-/* Refined navigation alignment and stronger skills presentation */
 
 html {
 
@@ -2518,7 +2489,6 @@ section {
 
 
 
-/* Keep scroll targets visually stable while sections reveal. */
 
 .section-reveal {
 
@@ -2925,7 +2895,6 @@ section {
 }
 
 
-/* Unified three-project presentation */
 .projects-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: stretch;
@@ -3117,7 +3086,6 @@ section {
 }
 
 
-/* Final project-card refinements */
 .skill-category::after {
   display: none;
   content: none;
@@ -3151,7 +3119,6 @@ section {
   min-height: 58px;
 }
 
-/* Source Code: red, distinct from the primary demo action. */
 .project-links .btn-source {
   border-color: #ff4057;
   color: #ff6678;
@@ -3169,7 +3136,6 @@ section {
   box-shadow: 0 0 18px rgba(255, 64, 87, .24);
 }
 
-/* Live Demo: warm amber for a clear, high-visibility primary action. */
 .project-links .btn-live-demo {
   border-color: #000000;
   background: #f4c95d;
