@@ -14,7 +14,6 @@ function initializeHackerPortfolio() {
   showBootScreen();
 }
 
-// A short visual loading sequence; it does not perform a real security scan.
 function showBootScreen() {
   const bootScreen = document.getElementById('boot-screen');
   const bootText = document.getElementById('boot-text');
@@ -121,8 +120,6 @@ function setupTypewriter() {
   typeCommand();
 }
 
-// The Matrix canvas is fixed to the viewport, so it remains active while every
-// section of this single-page portfolio is being viewed or scrolled.
 function setupMatrixRain() {
   const canvas = document.getElementById('matrix-canvas');
   if (!canvas || typeof canvas.getContext !== 'function') return;
@@ -162,7 +159,7 @@ function setupMatrixRain() {
     const width = window.innerWidth;
     const height = window.innerHeight;
 
-    // A translucent fill creates the fading trails without clearing the canvas.
+ 
     context.fillStyle = 'rgba(10, 10, 10, 0.055)';
     context.fillRect(0, 0, width, height);
     context.fillStyle = 'rgba(0, 255, 65, 0.72)';
@@ -278,8 +275,7 @@ function setupHackerNavigation() {
   }
 
   const scrollToSection = (target) => {
-    // For content sections, align the command/section heading just below the fixed nav.
-    // This avoids landing on a large empty top padding and having to scroll again.
+  
     const heading = target.matches('section') ? target.querySelector('.section-header') : null;
     const scrollTarget = heading || target;
     const navHeight = navbar ? navbar.getBoundingClientRect().height : 0;
@@ -293,7 +289,7 @@ function setupHackerNavigation() {
     });
   };
 
-  // Handle navigation, hero buttons, logo, and skip link consistently.
+  
   internalLinks.forEach((link) => {
     link.addEventListener('click', (event) => {
       const targetId = link.getAttribute('href');
